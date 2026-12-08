@@ -54,8 +54,10 @@ A **Django** file-upload app that organizes uploads by file extension and assign
 ## GitHub at a glance
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=biruksendeku&amp;theme=transparent&amp;hide_border=true" alt="Biruk's GitHub contribution streak" />
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=biruksendeku&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="Biruk's GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biruksendeku&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Most-used languages in Biruk's repositories" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=biruksendeku&amp;theme=github_dark" alt="Biruk's GitHub contribution summary" />
 </div>
 
 ---
