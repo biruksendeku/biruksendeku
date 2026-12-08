@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hi, I'm Biruk 👋
+<h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=28&amp;duration=2800&amp;pause=900&amp;color=0A7EA4&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Hi%2C+I%27m+Biruk+%F0%9F%91%8B;Backend-focused+Full-Stack+Developer;Building+with+Node.js+and+Express;Exploring+Python+and+AI" alt="Hi, I'm Biruk — backend-focused full-stack developer" />
+</h1>
 
-### Full-stack developer focused on backend engineering
+### Building practical software, one useful feature at a time
 
 I build practical web applications and backend services with **Node.js**.<br>
 Currently learning **Python** and exploring how AI can solve useful, real-world problems.
@@ -46,6 +48,15 @@ A small **Node.js, Redis, and BullMQ** project that handles search requests as b
 ### [Auto File Organizer (Python)](https://github.com/biruksendeku/auto-file-organizer-python)
 
 A **Django** file-upload app that organizes uploads by file extension and assigns unique filenames. It’s a Python counterpart to my [Express version](https://github.com/biruksendeku/auto-file-organizer).
+
+---
+
+## GitHub at a glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=biruksendeku&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="Biruk's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biruksendeku&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Most-used languages in Biruk's repositories" />
+</div>
 
 ---
 
