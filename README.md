@@ -2,114 +2,53 @@
 
 # Hi, I'm Biruk 👋
 
-### Full-Stack Developer · Backend Engineering · Exploring Artificial Intelligence
+### Full-stack developer focused on backend engineering
 
-*I build practical backend systems, and I'm now learning how software engineering connects with intelligent systems.*
+I build practical web applications and backend services with **Node.js**.<br>
+Currently learning **Python** and exploring how AI can solve useful, real-world problems.
 
-[GitHub](https://github.com/biruksendeku)
-[LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)
-[Email](mailto:YOUR-EMAIL)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0A7EA4&center=true&vCenter=true&width=700&lines=Node.js+%2B+Express+%2B+MongoDB+in+production-style+apps;REST+APIs%2C+authentication%2C+OAuth%2C+payments;Now+learning+Python%2C+PyTorch+and+ML+fundamentals" alt="Typing animation" />
-</div>
-
----
-
-## 👨‍💻 About me
-
-My main experience is with **JavaScript and the Node.js ecosystem**: Express.js, MongoDB, and server-side application development. I like designing backends that are clean, secure, and easy for others to build on.
-
-I'm now expanding into **Python and AI/ML**, because I want to understand intelligent systems from the inside, not just call them through an API.
-
-| | |
-|---|---|
-| 🔭 **Building** | Full-stack applications and reusable backend solutions |
-| 🌱 **Learning** | Python, PyTorch, and machine learning fundamentals |
-| 🧠 **Exploring** | AI, LLMs, and intelligent systems |
-| ⚙️ **Interested in** | APIs, authentication, distributed systems, AI applications |
-| 🎯 **Goal** | Build software that solves real problems and contributes to meaningful technological progress |
-
----
-
-## 🛠️ Technologies & tools
-
-<div align="center">
-**Languages**<br>
-[JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-[Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Backend**<br>
-[Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-[Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Databases & storage**<br>
-[MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-[Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**AI & ML (learning)**<br>
-[PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-**Frontend & tooling**<br>
-[HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-[CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-[Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-[GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+[GitHub profile](https://github.com/biruksendeku) · [Browse my projects](https://github.com/biruksendeku?tab=repositories)
 
 </div>
 
 ---
 
-## 🧠 Areas of interest
+## What I work on
 
-- **Artificial Intelligence:** machine learning, neural networks, intelligent systems
-- **Large Language Models:** LLM applications, computational linguistics, AI-powered tools
-- **Backend Engineering:** REST APIs, authentication, database architecture, scalable services
-- **Software Engineering:** algorithms, data structures, clean architecture
+- **Backend development:** REST APIs, authentication, background jobs, and service integrations
+- **JavaScript:** Node.js and Express applications backed by MongoDB or Redis
+- **Python:** learning Django by building and porting practical projects
+- **AI exploration:** experimenting with document search and learning the foundations of AI/ML
 
----
+## Tools I use
 
-## 🚀 What I like building
+<p>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img alt="BullMQ" src="https://img.shields.io/badge/BullMQ-E34F26?style=flat-square" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+</p>
 
-- Backend systems and REST APIs
-- Authentication systems and OAuth integrations
-- E-commerce applications and payment integrations
-- Developer tools and reusable software solutions
-- Applications that connect conventional software with AI capabilities
+## Featured projects
 
----
+### [Nexus Backend Commerce](https://github.com/biruksendeku/nexus-backend-commerce)
 
-## 📌 Featured projects
+A modular e-commerce backend built with **Node.js, Express, and MongoDB**. Includes authentication and role-based access, product and image management, orders, Stripe payments, and transactional email.
 
-<!-- Replace each row with a real project. Lead with the problem, then the result. -->
+### [Note Summarizer Grep AI](https://github.com/biruksendeku/note-summarizer-grep-ai)
 
-| Project | Problem it solves | Stack | Highlights |
-|---|---|---|---|
-| **[PROJECT-NAME](https://github.com/biruksendeku/REPO-NAME)** | One sentence on the real problem | Node.js · Express · MongoDB | e.g. JWT + OAuth login, role-based access |
-| **[PROJECT-NAME](https://github.com/biruksendeku/REPO-NAME)** | One sentence on the real problem | Node.js · Redis | e.g. caching cut response time by X% |
-| **[PROJECT-NAME](https://github.com/biruksendeku/REPO-NAME)** | One sentence on the real problem | Python · PyTorch | e.g. first model trained on dataset Y, accuracy Z% |
+A small **Node.js, Redis, and BullMQ** project that handles search requests as background jobs. It uses `grep` and stopword filtering to find relevant lines in a text corpus—a lightweight AI-style demo, not an LLM.
 
-More experiments and my ongoing learning journey are in my [pinned repositories](https://github.com/biruksendeku).
+### [Auto File Organizer (Python)](https://github.com/biruksendeku/auto-file-organizer-python)
 
----
-
-## 📊 GitHub activity
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=biruksendeku&show_icons=true&hide_border=true&theme=transparent" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biruksendeku&layout=compact&hide_border=true&theme=transparent" />
-</div>
+A **Django** file-upload app that organizes uploads by file extension and assigns unique filenames. It’s a Python counterpart to my [Express version](https://github.com/biruksendeku/auto-file-organizer).
 
 ---
 
-## 🤝 Let's connect
+## Say hello
 
-I'm open to learning, collaborating, and building useful things, especially around backend engineering and AI. If you're working on something interesting, I'd love to hear about it.
-
-[GitHub](https://github.com/biruksendeku)
-[LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)
-[Email](mailto:YOUR-EMAIL)
-
-<div align="center">
-*"Great software isn't just about writing code. It's about solving the right problems."*
-
-</div>
+Interested in backend engineering, practical AI experiments, or collaborating on a useful project? [Reach me through GitHub](https://github.com/biruksendeku).
