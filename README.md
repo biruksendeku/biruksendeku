@@ -1,15 +1,16 @@
 # Hi, I'm Biruk 👋
 
-### Full-Stack Developer | Backend Engineering | Building for the Real World
+### Full-Stack Developer | Backend Engineering | Exploring Artificial Intelligence
 
 I enjoy building practical web applications, designing backend systems, and solving problems through software.
 
-My primary development experience is with **JavaScript and the Node.js ecosystem**, particularly Express.js, MongoDB, and server-rendered applications. I'm also expanding into Python and Django to explore different approaches to backend development.
+My primary development experience is with **JavaScript and the Node.js ecosystem**, particularly Express.js, MongoDB, and server-side application development. I'm now expanding into Python and AI/ML, exploring how software engineering connects with intelligent systems.
 
 - 🔭 **Currently building:** Full-stack applications and reusable backend solutions.
-- 🌱 **Currently learning:** Python, Django, and better software architecture.
-- ⚙️ **Interested in:** Backend engineering, authentication, APIs, payments, and scalable web applications.
-- 🎯 **Long-term goal:** Build software that solves real problems and delivers genuinely useful experiences.
+- 🌱 **Currently learning:** Python, PyTorch, and machine learning fundamentals.
+- 🧠 **Exploring:** Artificial Intelligence, LLMs, and intelligent systems.
+- ⚙️ **Interested in:** Backend engineering, APIs, authentication, distributed systems, and AI applications.
+- 🎯 **Long-term goal:** Build software that solves real problems and contributes to meaningful technological progress.
 
 ---
 
@@ -24,14 +25,17 @@ My primary development experience is with **JavaScript and the Node.js ecosystem
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 **Databases & Storage**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Frontend & Other Tools**
+**AI & Machine Learning — Currently Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Frontend & Development Tools**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -40,34 +44,44 @@ My primary development experience is with **JavaScript and the Node.js ecosystem
 
 ---
 
+## 🧠 Areas of Interest
+
+- **Artificial Intelligence:** Machine learning, neural networks, and intelligent systems.
+- **Large Language Models:** LLM applications, computational linguistics, and AI-powered tools.
+- **Backend Engineering:** REST APIs, authentication, database architecture, and scalable services.
+- **Software Engineering:** Problem-solving, algorithms, data structures, and clean architecture.
+
+---
+
 ## 🚀 What I Like Building
 
-- **Backend Systems:** REST APIs, middleware, validation, error handling, and database architecture.
-- **Authentication:** Session-based authentication, OAuth integrations, and access control.
-- **E-commerce:** Product management, payment integrations, and reusable shop systems.
-- **Developer Tools:** Starter kits and reusable solutions that make development easier.
+- Backend systems and REST APIs.
+- Authentication systems and OAuth integrations.
+- E-commerce applications and payment integrations.
+- Developer tools and reusable software solutions.
+- Applications that connect conventional software with AI capabilities.
 
 ---
 
 ## 📌 Featured Projects
 
-Check out my pinned repositories below to see what I'm building and experimenting with.
+Check out my pinned repositories to explore my projects, experiments, and ongoing learning journey.
 
 ---
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=biruksendeku&show_icons=true&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ybiruksendeku&layout=compact&hide_border=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
-### Let's Connect
+## 🤝 Let's Connect
 
-I'm always interested in learning, collaborating, and building useful things.
+I'm interested in learning, collaborating, exploring new technologies, and building useful things.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biruksendeku)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
 
