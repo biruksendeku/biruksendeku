@@ -71,9 +71,9 @@ Check out my pinned repositories to explore my projects, experiments, and ongoin
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=biruksendeku&show_icons=true&hide_border=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=biruksendeku&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
@@ -81,7 +81,7 @@ Check out my pinned repositories to explore my projects, experiments, and ongoin
 
 I'm interested in learning, collaborating, exploring new technologies, and building useful things.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/biruksendeku)
 
 ---
 
